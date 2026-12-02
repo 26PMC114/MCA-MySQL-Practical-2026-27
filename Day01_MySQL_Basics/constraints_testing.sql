@@ -1,3 +1,13 @@
+/*
+--------------------------------------------------
+Course       : MySQL Practical
+Session      : Day 01 - MySQL Basics
+Topic        : Course table Creation
+Purpose      : Contraints testing 
+Author       : Amal Reji
+Date         : 02-12-2026
+--------------------------------------------------
+*/
 INSERT INTO department 
 (department_name, building) 
 VALUES 

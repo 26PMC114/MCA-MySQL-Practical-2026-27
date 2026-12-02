@@ -1,3 +1,13 @@
+/*
+--------------------------------------------------
+Course       : MySQL Practical
+Session      : Day 01 - MySQL Basics
+Topic        : Course table Creation
+Purpose      : Create library_db
+Author       : Amal Reji
+Date         : 02-12-2026
+--------------------------------------------------
+*/
 -- Create Database
 CREATE DATABASE library_db;
 
