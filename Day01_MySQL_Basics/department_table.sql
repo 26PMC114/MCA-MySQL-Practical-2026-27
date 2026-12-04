@@ -8,7 +8,7 @@ Author       : Amal Reji
 Date         : 02-12-2026
 --------------------------------------------------
 */
-CREATE TABLE department 
+CREATE TABLE  department 
 ( 
 department_id INT PRIMARY KEY AUTO_INCREMENT, 
 department_name VARCHAR(50) NOT NULL UNIQUE, 

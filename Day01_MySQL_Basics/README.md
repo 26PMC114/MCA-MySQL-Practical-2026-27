@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # MCA-MySQL-Practical-2026-27
 Daily MySQL practical exercises, SQL solutions, database design and learning evidence.
@@ -18,3 +19,7 @@ Daily MySQL practical exercises, SQL solutions, database design and learning evi
 
 
 
+=======
+# MCA-MySQL-Practical-2026-27
+Daily MySQL practical exercises, SQL solutions, database design and learning evidence.
+>>>>>>> 9725ed4 (Followup Day01)

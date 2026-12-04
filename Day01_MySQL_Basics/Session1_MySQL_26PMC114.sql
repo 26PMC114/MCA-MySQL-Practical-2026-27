@@ -9,7 +9,7 @@ Date         : 02-12-2026
 --------------------------------------------------
 */
 -- Create Database
-CREATE DATABASE library_db;
+CREATE DATABASE  library_db;
 
 -- Select Database
 USE library_db;
