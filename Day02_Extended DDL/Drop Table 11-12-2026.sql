@@ -1,3 +1,14 @@
+/*
+--------------------------------------------------
+Course       : MySQL Practical
+Session      : Session 1 Scenario
+Topic        : Extended DDL Part D 
+Purpose      : CO1 Completion
+Author       : Amal Reji
+Date         : 11-12-2026
+--------------------------------------------------
+*/
+
 USE college_db;
 
 #Q16
