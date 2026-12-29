@@ -46,4 +46,35 @@ ACTIVITY 6
 
 ACTIVITY 7
 
+<img width="1920" height="1080" alt="Simple Select 1" src="https://github.com/user-attachments/assets/0ba9f7b7-a79b-468c-ba73-db0fca08a826" />
+
+<img width="1920" height="1080" alt="Simple Select  2" src="https://github.com/user-attachments/assets/46f57b3c-34c3-49ae-af5b-2c3cbeddffed" />
+
+<img width="1920" height="1080" alt="Simple Select  3" src="https://github.com/user-attachments/assets/2b3e02bd-32ae-4776-b30a-8d1a0f519ecf" />
+
+<img width="1920" height="1080" alt="Simple Select  4" src="https://github.com/user-attachments/assets/1a735c8e-a3cc-41da-a537-3140ee73d340" />
+
+ACTIVITY 8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
