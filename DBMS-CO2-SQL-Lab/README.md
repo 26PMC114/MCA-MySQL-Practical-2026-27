@@ -56,6 +56,23 @@ ACTIVITY 7
 
 ACTIVITY 8
 
+<img width="1920" height="1080" alt="Arithmetic Operators 1" src="https://github.com/user-attachments/assets/1d4806c5-1e64-4395-bc4b-284222fdd3ce" />
+
+<img width="1920" height="1080" alt="Arithmetic Operators 2" src="https://github.com/user-attachments/assets/6ee458b4-031d-4035-b11d-3159797cd813" />
+
+<img width="1920" height="1080" alt="Arithmetic Operators 3" src="https://github.com/user-attachments/assets/d147b3d8-95b9-4bc0-a57c-0fc33df73875" />
+
+<img width="1920" height="1080" alt="Arithmetic Operators 4" src="https://github.com/user-attachments/assets/6c488a14-b263-48c4-a8e7-a461702026fe" />
+
+<img width="1920" height="1080" alt="Arithmetic Operators 5" src="https://github.com/user-attachments/assets/4a57b05f-d2c2-4a11-a2ba-18f73febddf0" />
+
+<img width="1920" height="1080" alt="Arithmetic Operators 6" src="https://github.com/user-attachments/assets/0579c2ab-779a-4d51-a75c-534dc76bdc13" />
+
+<img width="1920" height="1080" alt="Arithmetic Operators 7" src="https://github.com/user-attachments/assets/99aeae31-0ec8-4a1d-a3a1-a9bb60adb6bf" />
+
+ACTIVITY 9
+
+
 
 
 
