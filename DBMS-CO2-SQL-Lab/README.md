@@ -15,3 +15,17 @@
 <img width="1920" height="1080" alt="Update 5" src="https://github.com/user-attachments/assets/d0ef21a4-a773-4584-b86b-afddf7231f40" />
 
 <img width="1920" height="1080" alt="Update 6" src="https://github.com/user-attachments/assets/025eff13-5864-4358-91a7-ab4d280127d0" />
+
+<img width="1920" height="1080" alt="Sub Query insertion 1" src="https://github.com/user-attachments/assets/01ff1e87-3c86-4e45-bc74-d35b51431610" />
+
+<img width="1920" height="1080" alt="Sub Query insertion 2" src="https://github.com/user-attachments/assets/7eec7bc1-9a9e-4909-8fe0-a1ac68e9307f" />
+
+<img width="1920" height="1080" alt="Sub Query insertion3" src="https://github.com/user-attachments/assets/46b73437-a6d1-4123-ad04-4d164b222de5" />
+
+<img width="1920" height="1020" alt="Transaction 1 " src="https://github.com/user-attachments/assets/d0b9a37c-32f6-4b42-a062-0bde5f796134" />
+
+<img width="1920" height="1080" alt="Transaction 2" src="https://github.com/user-attachments/assets/304053c6-05ef-462a-854e-bf3f17e61a76" />
+
+<img width="1920" height="1080" alt="Transaction 3" src="https://github.com/user-attachments/assets/37d28f23-0e13-4d31-a069-68a1ab2e3c7d" />
+
+
