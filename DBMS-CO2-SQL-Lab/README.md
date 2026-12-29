@@ -1,8 +1,12 @@
+ACTIVITY 1 
+
 <img width="1920" height="1080" alt="Insert 1" src="https://github.com/user-attachments/assets/1bd9f1a1-1510-411c-b4f2-6007ad6887b5" />
 
 <img width="1920" height="1080" alt="Insert 2" src="https://github.com/user-attachments/assets/e333aae8-d55e-41a5-ae77-679274040584" />
 
 <img width="1920" height="1080" alt="Insert 3" src="https://github.com/user-attachments/assets/907a45f9-5145-412e-8918-2349e34aa08b" />
+
+ACTIVITY 2
 
 <img width="1920" height="1080" alt="Update 1" src="https://github.com/user-attachments/assets/de948ed3-9e09-43f5-81d1-2eb7e5b5e5d6" />
 
@@ -16,11 +20,15 @@
 
 <img width="1920" height="1080" alt="Update 6" src="https://github.com/user-attachments/assets/025eff13-5864-4358-91a7-ab4d280127d0" />
 
+ACTIVITY 4
+
 <img width="1920" height="1080" alt="Sub Query insertion 1" src="https://github.com/user-attachments/assets/01ff1e87-3c86-4e45-bc74-d35b51431610" />
 
 <img width="1920" height="1080" alt="Sub Query insertion 2" src="https://github.com/user-attachments/assets/7eec7bc1-9a9e-4909-8fe0-a1ac68e9307f" />
 
 <img width="1920" height="1080" alt="Sub Query insertion3" src="https://github.com/user-attachments/assets/46b73437-a6d1-4123-ad04-4d164b222de5" />
+
+ACTIVITY 5
 
 <img width="1920" height="1020" alt="Transaction 1 " src="https://github.com/user-attachments/assets/d0b9a37c-32f6-4b42-a062-0bde5f796134" />
 
