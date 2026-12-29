@@ -36,4 +36,14 @@ ACTIVITY 5
 
 <img width="1920" height="1080" alt="Transaction 3" src="https://github.com/user-attachments/assets/37d28f23-0e13-4d31-a069-68a1ab2e3c7d" />
 
+ACTIVITY 6
+
+<img width="1920" height="1080" alt="Rollback 1" src="https://github.com/user-attachments/assets/bc395aed-629a-44a5-afa8-dcc7dfec8c8d" />
+
+<img width="1920" height="1080" alt="Rollback 2" src="https://github.com/user-attachments/assets/dd625465-6bd7-4db0-ba16-9f55106577cc" />
+
+<img width="1920" height="1080" alt="Rollback 3" src="https://github.com/user-attachments/assets/627f88e5-06fe-4cfb-8fdc-05349079ec84" />
+
+ACTIVITY 7
+
 
