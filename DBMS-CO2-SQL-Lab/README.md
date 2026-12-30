@@ -126,6 +126,58 @@ ACTIVITY 13
 
 ACTIVITY 14
 
+<img width="1920" height="1080" alt="Using LIKE 1" src="https://github.com/user-attachments/assets/f270d8a8-93a4-4c1a-8665-2ad05bd4cc0a" />
+
+<img width="1920" height="1080" alt="Using LIKE 2" src="https://github.com/user-attachments/assets/6bfed716-7306-4f74-81cf-7e6254629a93" />
+
+<img width="1920" height="1080" alt="Using LIKE 3" src="https://github.com/user-attachments/assets/4a41b0e1-07da-4734-b42a-f4ee72139b9a" />
+
+<img width="1920" height="1080" alt="Using LIKE 4" src="https://github.com/user-attachments/assets/4be6ea46-4418-4ae6-a3b7-63fdbe9ff63a" />
+
+<img width="1920" height="1080" alt="Using LIKE 5" src="https://github.com/user-attachments/assets/54894009-aa04-466d-b5dc-e3d708a5da83" />
+
+<img width="1920" height="1080" alt="Using LIKE 6" src="https://github.com/user-attachments/assets/178ed109-a392-4a89-9257-2ebf2f4b8aec" />
+
+ACTIVITY 15
+
+<img width="1920" height="1080" alt="NULL or IS NOT NULL 1" src="https://github.com/user-attachments/assets/8b78e14c-2bf5-49e6-830a-c95d4d23aae5" />
+
+<img width="1920" height="1080" alt="NULL or IS NOT NULL 2" src="https://github.com/user-attachments/assets/9f61c811-3fff-40c2-9b8f-1ac225a5f440" />
+
+<img width="1920" height="1080" alt="NULL or IS NOT NULL 3" src="https://github.com/user-attachments/assets/c65de6f9-0851-45ac-95be-8cc73328cff2" />
+
+<img width="1920" height="1080" alt="NULL or IS NOT NULL 4" src="https://github.com/user-attachments/assets/94dfeea3-23f1-45be-bebb-171743ebc61a" />
+
+<img width="1920" height="1080" alt="NULL or IS NOT NULL 5" src="https://github.com/user-attachments/assets/3e13a0a4-edd6-460e-9a15-a8bb8ac07d14" />
+
+ACTIVITY 16
+
+<img width="1920" height="1080" alt="Using AND 1" src="https://github.com/user-attachments/assets/4f10937b-f19d-44e7-89e3-812fe304a0e9" />
+
+<img width="1920" height="1080" alt="Using AND 2" src="https://github.com/user-attachments/assets/93f630ce-7c1b-4b5f-a3d2-ef8ae088dba6" />
+
+<img width="1920" height="1080" alt="Using AND 3" src="https://github.com/user-attachments/assets/49c1052f-2a76-4658-8eae-6fed05eeb0b9" />
+
+<img width="1920" height="1080" alt="Using AND 4" src="https://github.com/user-attachments/assets/2eb2f170-bf7b-4c2a-8011-ffab7c987663" />
+
+ACTIVITY 17
+
+<img width="1920" height="1080" alt="Using OR 1" src="https://github.com/user-attachments/assets/ab2cbae9-c0d4-4b71-bcb1-2c527abff315" />
+
+<img width="1920" height="1080" alt="Using OR 2" src="https://github.com/user-attachments/assets/83f48ee2-7750-4e87-956c-b878a5761b9c" />
+
+<img width="1920" height="1080" alt="Using OR 3" src="https://github.com/user-attachments/assets/53593d8d-231f-4fa9-948f-5fdfbc7de25c" />
+
+<img width="1920" height="1080" alt="Using OR 4" src="https://github.com/user-attachments/assets/a35440c7-ac2d-44ce-ba9c-9629e6f150bf" />
+
+ACTIVITY 18
+
+
+
+
+
+
+
 
 
 
