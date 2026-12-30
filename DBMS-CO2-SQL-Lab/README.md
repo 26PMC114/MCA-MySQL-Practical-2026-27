@@ -72,6 +72,41 @@ ACTIVITY 8
 
 ACTIVITY 9
 
+<img width="1920" height="1080" alt="Distinct 1" src="https://github.com/user-attachments/assets/a4068f53-7619-4105-b9e8-313dd1ad7788" />
+
+<img width="1920" height="1080" alt="Distinct 2" src="https://github.com/user-attachments/assets/44f306c1-043e-4cf2-bf7c-00077d097981" />
+
+<img width="1920" height="1080" alt="Distinct 3" src="https://github.com/user-attachments/assets/cdfdbe64-7155-4afc-b761-56dccd673731" />
+
+ACTIVITY 10
+
+<img width="1920" height="1080" alt="Comparison Operator 1 " src="https://github.com/user-attachments/assets/839a07fe-e8d9-46ce-9633-963bc3d58234" />
+
+<img width="1920" height="1080" alt="Comparison Operator 2" src="https://github.com/user-attachments/assets/73c825ea-0df3-4063-b809-7397e0534e54" />
+
+<img width="1920" height="1080" alt="Comparison Operator 3" src="https://github.com/user-attachments/assets/da41c413-2305-4f23-b235-59cd1d481831" />
+
+<img width="1920" height="1080" alt="Comparison Operator 4" src="https://github.com/user-attachments/assets/d2461bd4-9e3a-495e-9ba2-3e30f0268d0b" />
+
+<img width="1920" height="1080" alt="Comparison Operator 5" src="https://github.com/user-attachments/assets/9376f875-d374-4d44-b90b-491fce484089" />
+
+<img width="1920" height="1080" alt="Comparison Operator 6" src="https://github.com/user-attachments/assets/33422c91-5b03-4777-859e-67754f5c0fff" />
+
+ACTIVITY 11
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
