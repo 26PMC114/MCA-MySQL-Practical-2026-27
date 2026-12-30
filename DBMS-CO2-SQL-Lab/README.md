@@ -172,14 +172,27 @@ ACTIVITY 17
 
 ACTIVITY 18
 
+<img width="1920" height="1080" alt="Using NOT 1" src="https://github.com/user-attachments/assets/f23c0d6b-fddf-42c7-9560-916d322ad9b4" />
 
+<img width="1920" height="1080" alt="Using NOT 2" src="https://github.com/user-attachments/assets/0853c2e4-0681-4ce4-bf54-4874bc9ecf2b" />
 
+<img width="1920" height="1080" alt="Using NOT 3" src="https://github.com/user-attachments/assets/01e84395-487f-4bde-bd5b-0f7d9cf0e4e4" />
 
+<img width="1920" height="1080" alt="Using NOT 4" src="https://github.com/user-attachments/assets/d6b7962e-8a77-4600-a7f6-1c64b224a037" />
 
+<img width="1920" height="1080" alt="Using NOT 5" src="https://github.com/user-attachments/assets/229b66e3-89d7-4197-9b71-10a287152b05" />
 
+ACTIVITY 19
 
+<img width="1920" height="1080" alt="Combining Logical Operator 1" src="https://github.com/user-attachments/assets/3c493b55-8123-4496-a011-abe6c0ab29b7" />
 
+<img width="1920" height="1080" alt="Combining Logical Operator 2" src="https://github.com/user-attachments/assets/2ba014a7-9793-4b12-b8ff-a399a061360a" />
 
+<img width="1920" height="1080" alt="Combining Logical Operator 3" src="https://github.com/user-attachments/assets/b647b47e-1c26-4faa-99b6-f85a2df8fd8b" />
+
+<img width="1920" height="1080" alt="Combining Logical Operator 4" src="https://github.com/user-attachments/assets/7fda7515-653d-49d4-a9ff-3b8142b16eef" />
+
+<img width="1920" height="1080" alt="Combining Logical Operator 5" src="https://github.com/user-attachments/assets/8f262621-9e91-45c7-875d-9eb1d4cf6438" />
 
 
 
